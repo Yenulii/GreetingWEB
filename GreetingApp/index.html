@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Welcome</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin: 0;
+        }
+
+        .card {
+            background: rgba(255, 255, 255, 0.95);
+            padding: 50px 40px;
+            border-radius: 20px;
+            text-align: center;
+            width: 400px;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+        }
+
+        h1 {
+            color: #4b0082;
+            margin-bottom: 10px;
+        }
+
+        p {
+            color: #666;
+            margin-bottom: 25px;
+        }
+
+        /* Modern Input Styling */
+        input[type="text"] {
+            width: 100%;
+            padding: 12px 20px;
+            margin: 10px 0 25px 0;
+            display: inline-block;
+            border: 2px solid #ddd;
+            border-radius: 50px;
+            box-sizing: border-box;
+            outline: none;
+            transition: border-color 0.3s;
+            font-size: 1rem;
+        }
+
+        input[type="text"]:focus {
+            border-color: #764ba2;
+        }
+
+        /* Styled Submit Button */
+        button {
+            width: 100%;
+            background-color: #764ba2;
+            color: white;
+            padding: 14px 20px;
+            border: none;
+            border-radius: 50px;
+            cursor: pointer;
+            font-size: 1.1rem;
+            font-weight: bold;
+            transition: background 0.3s, transform 0.2s;
+            box-shadow: 0 4px 15px rgba(118, 75, 162, 0.4);
+        }
+
+        button:hover {
+            background-color: #667eea;
+            transform: translateY(-2px);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="card">
+        <h1>WELCOME</h1>
+        <p>Please enter your name to receive a greeting.</p>
+        
+        <form action="/greet" method="POST">
+            <input type="text" name="username" placeholder="Your Name" required>
+            <button type="submit">Get Greeting</button>
+        </form>
+    </div>
+
+</body>
+</html>
